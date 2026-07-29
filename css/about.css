@@ -1,0 +1,26 @@
+.nav {
+    background-color: rgb(0, 5,10);
+}
+.nav-link {
+    color: red;
+}
+
+.hero-section {
+    background-image: url('images/inside-restaurant.jpg');
+    background-size: cover; /* Scales image to cover full width and height without stretching */
+    background-position: center; /* Centers the focal point of the image */
+    background-repeat: no-repeat; /* Prevents repeating/tiling */
+    width: 100%;
+    min-height: 100vh; /* Fills 100% of the screen height */
+}
+/* Center container on top of background photo */
+.bio-container {
+    max-width: 850px;
+    margin: 90px auto;
+    padding: 30px;
+    background-color: rgba(0, 0, 0, 0.75); /* Dark semi-transparent overlay */
+    border-radius: 12px;
+    text-align: center;
+    color: #ffffff;
+}
+

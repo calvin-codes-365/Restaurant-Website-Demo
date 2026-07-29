@@ -1,0 +1,35 @@
+.nav {
+    background-color: rgb(0, 5,10);
+}
+.nav-link {
+    color: red;
+}
+.hero-section {
+    background-image: url('Images/Inside_Restaurant.jpg');
+    background-size: cover;       /* Scales image to cover full width and height without stretching */
+    background-position: center;  /* Centers the focal point of the image */
+    background-repeat: no-repeat; /* Prevents repeating/tiling */
+    width: 100%;
+    min-height: 100vh;            /* Fills 100% of the screen height */
+}
+.hero-section {
+    /* Set full background image */
+    background-image: url('your-background-image.jpg');
+    background-size: cover;       /* Ensures image covers the whole section */
+    background-position: center;   /* Keeps background centered */
+    background-repeat: no-repeat;
+    min-height: 80vh;              /* Adjust height as needed */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+/* Logo Sizing */
+.hero-logo {
+    max-width: 300px;
+    height: auto;
+    margin-top: -215px;   /* Negative margin pulls the logo upwards */
+    margin-bottom: 20px;
+}
+
