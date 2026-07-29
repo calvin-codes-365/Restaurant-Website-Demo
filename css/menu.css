@@ -5,14 +5,23 @@
     color: red;
 }
 
-.form-group label {
-    color: #ffffff;                        /* White text color */
-    font-size: 1.1rem;                     /* Larger font size */
-    font-weight: 600;
-    margin-bottom: 8px;
+.hero-section {
+    background-image: url('images/inside-restaurant.jpg');
+    background-size: cover;       /* Scales image to cover full width and height without stretching */
+    background-position: center;  /* Centers the focal point of the image */
+    background-repeat: no-repeat; /* Prevents repeating/tiling */
+    width: 100%;
+    min-height: 100vh;            /* Fills 100% of the screen height */
 }
 
-.bg-dark-overlay {
-    background-color: rgba(0, 0, 0, 0.75);
+/* Center container on top of background photo */
+.menu-container {
+    max-width: 850px;
+    margin: 90px auto;
+    padding: 75px;
+    background-color: rgba(0, 0, 0, 0.75); /* Dark semi-transparent overlay */
+    border-radius: 52px;
+    text-align: center;
+    color: #ffffff;
 }
 
