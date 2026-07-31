@@ -34,3 +34,11 @@ Building this project from scratch provided deep, hands-on experience across the
 
 ---
 *This repository serves as a showcase of my journey transitioning from static layouts to dynamic, responsive web applications.*
+
+Demonstration:
+
+https://github.com/user-attachments/assets/1a9bc669-0d1c-40de-b09f-cbd4d0eb9018
+
+
+
+
