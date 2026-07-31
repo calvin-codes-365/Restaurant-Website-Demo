@@ -35,7 +35,7 @@ Building this project from scratch provided deep, hands-on experience across the
 ---
 *This repository serves as a showcase of my journey transitioning from static layouts to dynamic, responsive web applications.*
 
-Demonstration:
+Demonstration: https://calvin-codes-365.github.io/Restaurant-Website-Demo/index.html
 
 https://github.com/user-attachments/assets/1a9bc669-0d1c-40de-b09f-cbd4d0eb9018
 
